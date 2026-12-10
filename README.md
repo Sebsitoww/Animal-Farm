@@ -1,8 +1,9 @@
 ## Veterinaria Animal Farm grupo_5
-## Integrantes: Laura Liced Molano Amorocho
-## Bridel Sharith Chaparro Rodriguez 
-## Karen Juliana Acosta Rivera
-## Juan Sebastian Gil Salamanca
+## Integrantes: 
+Laura Liced Molano Amorocho
+Bridel Sharith Chaparro Rodriguez 
+Karen Juliana Acosta Rivera
+Juan Sebastian Gil Salamanca
 
 
 
